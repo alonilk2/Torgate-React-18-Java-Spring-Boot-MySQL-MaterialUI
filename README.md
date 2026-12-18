@@ -24,3 +24,7 @@ Torgate היא מערכת מתקדמת לניהול תורים לעסקים, ה�
 5. MaterialUI
 6. SASS
 7. Google Cloud Platform
+
+## תכנון מערכת הזמנות
+
+למי שמתכננים תהליך דומה, כתבתי [מדריך לאפיון מערכת הרשמה לקורסים ולסדנאות](https://www.alondev.com/he/insights/course-registration/) ובו דוגמאות לניהול מקומות, ביטולים ורישום.
